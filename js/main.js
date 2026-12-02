@@ -30,3 +30,27 @@ document.querySelectorAll('[data-nav-menu] a').forEach((link) => {
     link.setAttribute('aria-current', 'page');
   }
 });
+
+const galleryFilters = document.querySelectorAll('[data-gallery-filter]');
+const galleryItems = document.querySelectorAll('[data-gallery-group]');
+
+if (galleryFilters.length && galleryItems.length) {
+  galleryFilters.forEach((filter) => {
+    filter.addEventListener('click', () => {
+      const selectedGroup = filter.getAttribute('data-gallery-filter');
+
+      galleryFilters.forEach((item) => {
+        const isActive = item === filter;
+        item.classList.toggle('gallery-filter-active', isActive);
+        item.setAttribute('aria-pressed', String(isActive));
+      });
+
+      galleryItems.forEach((item) => {
+        const isVisible =
+          selectedGroup === 'all' ||
+          item.getAttribute('data-gallery-group') === selectedGroup;
+        item.hidden = !isVisible;
+      });
+    });
+  });
+}

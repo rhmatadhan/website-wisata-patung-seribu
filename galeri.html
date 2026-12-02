@@ -9,6 +9,7 @@
     />
     <title>Galeri | Wisata Patung Seribu</title>
     <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/gallery.css" />
   </head>
   <body>
     <header class="site-header">
@@ -44,35 +45,90 @@
         </div>
       </nav>
     </header>
-    <main class="page-main">
-      <section class="page-hero" aria-labelledby="gallery-title">
+    <main class="page-main gallery-page">
+      <section class="page-hero gallery-page-hero" aria-labelledby="gallery-title">
         <div class="page-hero-inner container">
           <p class="eyebrow">Dokumentasi</p>
           <h1 id="gallery-title">Galeri</h1>
+          <p class="gallery-subtitle">Pengantar singkat perlu diverifikasi</p>
         </div>
       </section>
-      <section class="content-section">
+      <section class="content-section gallery-section">
         <div class="container">
-          <div class="placeholder-grid" aria-label="Galeri foto contoh">
-            <figure class="placeholder-card">
+          <div class="gallery-filters" aria-label="Kelompok galeri">
+            <button
+              class="gallery-filter gallery-filter-active"
+              type="button"
+              data-gallery-filter="all"
+              aria-pressed="true"
+            >
+              Semua
+            </button>
+            <button
+              class="gallery-filter"
+              type="button"
+              data-gallery-filter="group-1"
+              aria-pressed="false"
+            >
+              Kelompok 1
+            </button>
+            <button
+              class="gallery-filter"
+              type="button"
+              data-gallery-filter="group-2"
+              aria-pressed="false"
+            >
+              Kelompok 2
+            </button>
+          </div>
+          <div class="gallery-grid" aria-label="Galeri foto Patung Seribu">
+            <figure class="gallery-item" data-gallery-group="group-1">
               <img
                 src="assets/images/patung-seribu.webp"
                 alt="Tampilan Patung Seribu"
               />
+              <figcaption>[caption perlu diisi]</figcaption>
             </figure>
-            <figure class="placeholder-card">
+            <figure class="gallery-item" data-gallery-group="group-1">
               <img
                 src="assets/images/patung-seribu.webp"
                 alt="Patung Seribu sebagai destinasi wisata"
               />
+              <figcaption>[caption perlu diisi]</figcaption>
             </figure>
-            <figure class="placeholder-card">
+            <figure class="gallery-item" data-gallery-group="group-1">
               <img
                 src="assets/images/patung-seribu.webp"
                 alt="Kawasan Vihara Ksitigarbha Bodhisattva"
               />
+              <figcaption>[caption perlu diisi]</figcaption>
+            </figure>
+            <figure class="gallery-item" data-gallery-group="group-2">
+              <img
+                src="assets/images/patung-seribu.webp"
+                alt="Deretan patung di kawasan Vihara Ksitigarbha Bodhisattva"
+              />
+              <figcaption>[caption perlu diisi]</figcaption>
+            </figure>
+            <figure class="gallery-item" data-gallery-group="group-2">
+              <img
+                src="assets/images/patung-seribu.webp"
+                alt="Lingkungan wisata Patung Seribu"
+              />
+              <figcaption>[caption perlu diisi]</figcaption>
+            </figure>
+            <figure class="gallery-item" data-gallery-group="group-2">
+              <img
+                src="assets/images/patung-seribu.webp"
+                alt="Area dokumentasi Wisata Patung Seribu"
+              />
+              <figcaption>[caption perlu diisi]</figcaption>
             </figure>
           </div>
+          <p class="gallery-note">
+            Dokumentasi foto disajikan dalam susunan grid untuk memudahkan
+            penelusuran.
+          </p>
         </div>
       </section>
     </main>
