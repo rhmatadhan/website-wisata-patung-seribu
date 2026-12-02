@@ -9,6 +9,7 @@
     />
     <title>Galeri | Wisata Patung Seribu</title>
     <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/gallery.css" />
   </head>
   <body>
     <header class="site-header">
@@ -44,35 +45,118 @@
         </div>
       </nav>
     </header>
-    <main class="page-main">
-      <section class="page-hero" aria-labelledby="gallery-title">
+    <main class="page-main gallery-page">
+      <section class="page-hero gallery-page-hero" aria-labelledby="gallery-title">
         <div class="page-hero-inner container">
           <p class="eyebrow">Dokumentasi</p>
           <h1 id="gallery-title">Galeri</h1>
+          <p class="gallery-subtitle">Menampilkan kemegahan ratusan patung Lohan (Arahat) dengan ekspresi wajah yang unik di Vihara Ksitigarbha Bodhisattva, Tanjungpinang. Setiap pahatan batu dalam galeri ini merekam detail seni, ketenangan spiritual, dan kekayaan budaya yang menjadikan Patung Seribu salah satu destinasi paling ikonik di Kepulauan Riau.</p>
         </div>
       </section>
-      <section class="content-section">
+      <section class="content-section gallery-section">
         <div class="container">
-          <div class="placeholder-grid" aria-label="Galeri foto contoh">
-            <figure class="placeholder-card">
-              <img
-                src="assets/images/patung-seribu.webp"
-                alt="Tampilan Patung Seribu"
-              />
+          <div class="gallery-filters" aria-label="Kelompok galeri">
+            <button
+              class="gallery-filter gallery-filter-active"
+              type="button"
+              data-gallery-filter="all"
+              aria-pressed="true"
+            >
+              Semua
+            </button>
+            <button
+              class="gallery-filter"
+              type="button"
+              data-gallery-filter="group-1"
+              aria-pressed="false"
+            >
+              Patung Besar
+            </button>
+            <button
+              class="gallery-filter"
+              type="button"
+              data-gallery-filter="group-2"
+              aria-pressed="false"
+            >
+              Patung Kecil
+            </button>
+          </div>
+          <div class="gallery-grid" aria-label="Galeri foto Patung Seribu">
+            <figure class="gallery-item" data-gallery-group="group-1">
+              <button
+                class="gallery-image-button"
+                type="button"
+                aria-label="Tampilkan foto patung naga besar dalam layar penuh"
+                data-gallery-open
+              >
+                <img
+                  src="assets/images/patung%20besar1.jpg"
+                  alt="Patung naga besar di kawasan vihara"
+                />
+              </button>
+              <figcaption>Patung besar di kawasan vihara</figcaption>
             </figure>
-            <figure class="placeholder-card">
-              <img
-                src="assets/images/patung-seribu.webp"
-                alt="Patung Seribu sebagai destinasi wisata"
-              />
+            <figure class="gallery-item" data-gallery-group="group-1">
+              <button
+                class="gallery-image-button"
+                type="button"
+                aria-label="Tampilkan foto Patung Ksitigarbha Bodhisattva dalam layar penuh"
+                data-gallery-open
+              >
+                <img
+                  src="assets/images/patung%20besar2.jpg"
+                  alt="Patung Ksitigarbha Bodhisattva di depan bangunan vihara"
+                />
+              </button>
+              <figcaption>Patung Ksitigarbha Bodhisattva</figcaption>
             </figure>
-            <figure class="placeholder-card">
-              <img
-                src="assets/images/patung-seribu.webp"
-                alt="Kawasan Vihara Ksitigarbha Bodhisattva"
-              />
+            <figure class="gallery-item" data-gallery-group="group-1">
+              <button
+                class="gallery-image-button"
+                type="button"
+                aria-label="Tampilkan foto patung besar dalam layar penuh"
+                data-gallery-open
+              >
+                <img
+                  src="assets/images/patung%20besar3.jpg"
+                  alt="Patung besar di area Vihara Ksitigarbha Bodhisattva"
+                />
+              </button>
+              <figcaption>Patung besar di area vihara</figcaption>
+            </figure>
+            <figure class="gallery-item" data-gallery-group="group-2">
+              <button
+                class="gallery-image-button"
+                type="button"
+                aria-label="Tampilkan foto deretan patung kecil dalam layar penuh"
+                data-gallery-open
+              >
+                <img
+                  src="assets/images/patung%20kecil1.jpg"
+                  alt="Deretan patung kecil mengelilingi taman"
+                />
+              </button>
+              <figcaption>Deretan patung kecil di taman</figcaption>
+            </figure>
+            <figure class="gallery-item" data-gallery-group="group-2">
+              <button
+                class="gallery-image-button"
+                type="button"
+                aria-label="Tampilkan foto patung naga dalam layar penuh"
+                data-gallery-open
+              >
+                <img
+                  src="assets/images/patung%20kecil3.jpg"
+                  alt="Patung naga di area vihara"
+                />
+              </button>
+              <figcaption>Patung naga di area vihara</figcaption>
             </figure>
           </div>
+          <p class="gallery-note">
+            Ketuk foto untuk menampilkannya dalam layar penuh. Tekan Esc atau
+            tombol tutup untuk kembali ke galeri.
+          </p>
         </div>
       </section>
     </main>
@@ -101,6 +185,25 @@
         <p class="copyright">&copy; 2026 Wisata Patung Seribu</p>
       </div>
     </footer>
+    <dialog
+      class="gallery-lightbox"
+      aria-label="Tampilan foto galeri"
+      data-gallery-lightbox
+    >
+      <button
+        class="gallery-lightbox-close"
+        type="button"
+        aria-label="Tutup foto"
+        data-gallery-close
+      >
+        &times;
+      </button>
+      <img
+        class="gallery-lightbox-image"
+        alt=""
+        data-gallery-lightbox-image
+      />
+    </dialog>
     <script src="js/main.js"></script>
   </body>
 </html>
