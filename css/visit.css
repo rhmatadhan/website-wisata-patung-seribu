@@ -4,28 +4,45 @@
 }
 
 .visit-hero {
-  min-height: 190px;
+  position: relative;
+  min-height: 320px;
   display: flex;
   align-items: flex-end;
-  background: linear-gradient(135deg, #9db0a1 0%, #c9d1c4 100%);
-  color: var(--visit-ink);
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(26, 52, 40, 0.88) 0%, rgba(26, 52, 40, 0.62) 48%, rgba(26, 52, 40, 0.12) 100%),
+    url("../assets/images/patung-seribu.webp") center 48% / cover no-repeat;
+  color: var(--white);
 }
 
 .visit-hero-inner {
-  padding: 40px 0 34px;
+  position: relative;
+  z-index: 1;
+  padding: 64px 0 52px;
+}
+
+.visit-hero-eyebrow {
+  margin: 0 0 12px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.86);
 }
 
 .visit-hero h1 {
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(38px, 5.2vw, 64px);
-  line-height: 1;
+  line-height: 1.05;
   font-weight: 500;
 }
 
 .visit-hero-description {
   margin: 16px 0 0;
-  font-size: 16px;
+  max-width: 440px;
+  font-size: 17px;
+  color: rgba(255, 255, 255, 0.88);
 }
 
 .visit-content {
