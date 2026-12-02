@@ -93,6 +93,20 @@
   margin: 0;
 }
 
+.visit-map-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: var(--green);
+  color: var(--white);
+  font-weight: 800;
+  text-decoration: none;
+  text-align: center;
+}
+
 .visit-guidance {
   padding: 64px 0;
   background: #edf0ed;
