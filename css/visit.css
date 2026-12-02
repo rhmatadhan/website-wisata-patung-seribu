@@ -46,13 +46,72 @@
 }
 
 .visit-content {
-  padding: 72px 0;
+  padding: 0 0 72px;
   background: #fbfdfb;
+}
+
+.visit-overview {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: -34px;
+  margin-bottom: 28px;
+  overflow: hidden;
+  border: 1px solid rgba(62, 90, 74, 0.10);
+  border-radius: 18px;
+  background: var(--white);
+  box-shadow: 0 18px 45px rgba(33, 50, 41, 0.10);
+}
+
+.visit-overview-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 20px 24px;
+}
+
+.visit-overview-item + .visit-overview-item {
+  border-left: 1px solid rgba(62, 90, 74, 0.10);
+}
+
+.visit-overview-icon {
+  display: grid;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e7ede7;
+  color: var(--visit-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.visit-overview-item div {
+  display: grid;
+  min-width: 0;
+}
+
+.visit-overview-item small {
+  color: #7a8b80;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.visit-overview-item strong {
+  overflow-wrap: anywhere;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
 }
 
 .visit-content-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.08fr) minmax(340px, 0.92fr);
   gap: 24px;
 }
 
@@ -63,9 +122,23 @@
 }
 
 .visit-location-card {
-  padding: 48px;
-  background: #f0f1ed;
+  padding: 38px 40px;
+  background: linear-gradient(145deg, #ffffff 0%, #f1f3ed 100%);
   box-shadow: 0 12px 28px rgba(33, 50, 41, 0.08);
+}
+
+.visit-card-heading {
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(62, 90, 74, 0.12);
+}
+
+.visit-card-heading p {
+  margin: 0 0 4px;
+  color: #7a8b80;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 
 .visit-location-card h2,
@@ -79,13 +152,17 @@
 
 .visit-details {
   display: grid;
-  gap: 16px;
-  margin: 22px 0 0;
+  gap: 12px;
+  margin: 18px 0 0;
 }
 
-.visit-details div {
+.visit-detail-row {
   display: grid;
-  gap: 4px;
+  gap: 6px;
+  padding: 12px 14px;
+  border: 1px solid rgba(62, 90, 74, 0.08);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.68);
 }
 
 .visit-details dt {
@@ -93,8 +170,29 @@
   color: var(--visit-ink);
 }
 
+.visit-details dt span {
+  display: inline-grid;
+  width: 26px;
+  height: 26px;
+  margin-right: 6px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e7ede7;
+  text-align: center;
+}
+
 .visit-details dd {
   margin: 0;
+}
+
+.visit-detail-row-split {
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.visit-detail-row-split > div {
+  display: grid;
+  gap: 6px;
 }
 
 .visit-map-card {
@@ -183,7 +281,22 @@
   }
 
   .visit-content {
-    padding: 48px 0;
+    padding: 0 0 48px;
+  }
+
+  .visit-overview {
+    grid-template-columns: 1fr;
+    margin-top: -20px;
+    margin-bottom: 18px;
+  }
+
+  .visit-overview-item {
+    padding: 14px 18px;
+  }
+
+  .visit-overview-item + .visit-overview-item {
+    border-top: 1px solid rgba(62, 90, 74, 0.10);
+    border-left: 0;
   }
 
   .visit-content-grid {
@@ -197,7 +310,11 @@
   }
 
   .visit-location-card {
-    padding: 38px 24px;
+    padding: 28px 18px;
+  }
+
+  .visit-detail-row-split {
+    grid-template-columns: 1fr;
   }
 
   .visit-location-card h2,
