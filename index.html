@@ -9,8 +9,9 @@
     />
     <title>Beranda | Wisata Patung Seribu</title>
     <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/home.css" />
   </head>
-  <body>
+  <body class="home-page">
     <header class="site-header">
       <nav class="navbar container" aria-label="Navigasi utama">
         <a
@@ -46,19 +47,133 @@
         </div>
       </nav>
     </header>
-    <main>
-      <section class="hero" aria-labelledby="home-title">
-        <div class="hero-inner container">
-          <div class="hero-copy">
-            <p class="eyebrow">Vihara Ksitigarbha Bodhisattva</p>
-            <h1 id="home-title">Patung Seribu</h1>
-            <p>
-              Temukan informasi, sejarah, dan daya tarik wisata religi serta
-              budaya di Tanjungpinang.
-            </p>
-            <a class="button button-light" href="profil-sejarah.html"
-              >Lihat Profil</a
+    <main class="home-main">
+      <section class="home-hero" aria-labelledby="home-title">
+        <div class="home-hero-inner container">
+          <h1 id="home-title">
+            Patung Seribu
+            <span>(Vihara Ksitigarbha Bodhisattva)</span>
+          </h1>
+          <p class="home-location">Tanjungpinang, Kepulauan Riau</p>
+          <p class="home-hero-description">
+            Temukan pengalaman wisata religi dan budaya khas Tanjungpinang.
+          </p>
+          <div class="home-hero-actions" aria-label="Akses cepat">
+            <a class="home-button home-button-primary" href="informasi-kunjungan.html"
+              >Kenali tempat ini</a
             >
+            <a class="home-button home-button-secondary" href="galeri.html"
+              >Lihat galeri</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="home-section home-attractions" aria-labelledby="attractions-title">
+        <div class="container">
+          <h2 id="attractions-title">Daya tarik</h2>
+          <div class="home-attraction-grid">
+            <article class="home-attraction-card">
+              <div class="home-placeholder">
+                <img
+                  src="assets/images/patung-seribu.webp"
+                  alt="Deretan patung di kawasan Vihara Ksitigarbha Bodhisattva"
+                  width="1200"
+                  height="800"
+                />
+                <span>Patung dan elemen visual khas</span>
+              </div>
+            </article>
+            <article class="home-attraction-card">
+              <div class="home-placeholder">
+                <img
+                  src="assets/images/patung-seribu.webp"
+                  alt="Detail patung di kawasan Vihara Ksitigarbha Bodhisattva"
+                  width="1200"
+                  height="800"
+                />
+                <span>Deretan patung di kawasan vihara</span>
+              </div>
+            </article>
+            <article class="home-attraction-card">
+              <div class="home-placeholder">
+                <img
+                  src="assets/images/patung-seribu.webp"
+                  alt="Patung-patung putih di kawasan Patung Seribu"
+                  width="1200"
+                  height="800"
+                />
+                <span>Detail Patung Seribu</span>
+              </div>
+            </article>
+          </div>
+          <a class="home-text-link" href="daya-tarik.html">Lihat semua daya tarik</a>
+        </div>
+      </section>
+
+      <section class="home-section home-profile" aria-labelledby="profile-title">
+        <div class="container home-profile-grid">
+          <div class="home-profile-copy">
+            <h2 id="profile-title">Profil dan sejarah</h2>
+            <p>Pengenalan singkat destinasi dan perjalanan sejarahnya.</p>
+            <a class="home-text-link" href="profil-sejarah.html">Baca selengkapnya</a>
+          </div>
+          <div class="home-profile-media">
+            <img
+              src="assets/images/patung-seribu.webp"
+              alt="Deretan patung di kawasan Vihara Ksitigarbha Bodhisattva"
+              width="1200"
+              height="800"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="home-section home-gallery" aria-labelledby="gallery-title">
+        <div class="container">
+          <h2 id="gallery-title">Galeri</h2>
+          <div class="home-gallery-grid" aria-label="Pratinjau galeri">
+            <img
+              src="assets/images/patung-seribu.webp"
+              alt="Deretan patung di kawasan Vihara Ksitigarbha Bodhisattva"
+              width="1200"
+              height="800"
+            />
+            <img
+              src="assets/images/patung-seribu.webp"
+              alt="Detail patung di kawasan Vihara Ksitigarbha Bodhisattva"
+              width="1200"
+              height="800"
+            />
+            <img
+              src="assets/images/patung-seribu.webp"
+              alt="Deretan patung putih di Patung Seribu"
+              width="1200"
+              height="800"
+            />
+            <img
+              src="assets/images/patung-seribu.webp"
+              alt="Suasana kawasan Patung Seribu"
+              width="1200"
+              height="800"
+            />
+          </div>
+          <a class="home-text-link" href="galeri.html">Lihat galeri lengkap</a>
+        </div>
+      </section>
+
+      <section class="home-section home-visit" aria-labelledby="visit-title">
+        <div class="container home-visit-grid">
+          <div class="home-visit-copy">
+            <h2 id="visit-title">Informasi kunjungan</h2>
+            <p><strong>Alamat:</strong> Tanjungpinang, Kepulauan Riau.</p>
+            <p><strong>Panduan etika:</strong> Ikuti aturan tempat ibadah dan penghormatan pengunjung.</p>
+            <a class="home-button home-button-primary" href="informasi-kunjungan.html"
+              >Buka di aplikasi peta</a
+            >
+          </div>
+          <div class="home-placeholder home-visit-placeholder" role="img" aria-label="Placeholder peta atau tampilan lokasi">
+            <span>Peta destinasi atau tampilan lokasi</span>
           </div>
         </div>
       </section>
