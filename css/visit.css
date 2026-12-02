@@ -1,0 +1,158 @@
+:root {
+  --visit-sage: #91a69a;
+  --visit-ink: #3f594b;
+}
+
+.visit-hero {
+  min-height: 190px;
+  display: flex;
+  align-items: flex-end;
+  background: linear-gradient(135deg, #9db0a1 0%, #c9d1c4 100%);
+  color: var(--visit-ink);
+}
+
+.visit-hero-inner {
+  padding: 40px 0 34px;
+}
+
+.visit-hero h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(38px, 5.2vw, 64px);
+  line-height: 1;
+  font-weight: 500;
+}
+
+.visit-hero-description {
+  margin: 16px 0 0;
+  font-size: 16px;
+}
+
+.visit-content {
+  padding: 72px 0;
+  background: #fbfdfb;
+}
+
+.visit-content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+}
+
+.visit-location-card,
+.visit-map-card {
+  min-height: 260px;
+  border-radius: 14px;
+}
+
+.visit-location-card {
+  padding: 48px;
+  background: #f0f1ed;
+  box-shadow: 0 12px 28px rgba(33, 50, 41, 0.08);
+}
+
+.visit-location-card h2,
+.visit-guidance h2 {
+  margin: 0;
+  color: var(--visit-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.visit-details {
+  display: grid;
+  gap: 16px;
+  margin: 22px 0 0;
+}
+
+.visit-details div {
+  display: grid;
+  gap: 4px;
+}
+
+.visit-details dt {
+  font-weight: 800;
+  color: var(--visit-ink);
+}
+
+.visit-details dd {
+  margin: 0;
+}
+
+.visit-map-card {
+  display: grid;
+  place-items: center;
+  padding: 32px;
+  background: var(--visit-sage);
+  color: #20372a;
+  text-align: center;
+}
+
+.visit-map-card p {
+  margin: 0;
+}
+
+.visit-guidance {
+  padding: 64px 0;
+  background: #edf0ed;
+  color: var(--visit-ink);
+}
+
+.visit-guidance-inner {
+  display: grid;
+  gap: 8px;
+}
+
+.visit-guidance h2 + p {
+  margin: 0 0 24px;
+}
+
+.visit-guidance p {
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .visit-hero {
+    min-height: 220px;
+  }
+
+  .visit-hero-inner {
+    padding: 48px 0 32px;
+  }
+
+  .visit-hero h1 {
+    font-size: 42px;
+  }
+
+  .visit-hero-description {
+    max-width: 300px;
+  }
+
+  .visit-content {
+    padding: 48px 0;
+  }
+
+  .visit-content-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .visit-location-card,
+  .visit-map-card {
+    min-height: 220px;
+  }
+
+  .visit-location-card {
+    padding: 38px 24px;
+  }
+
+  .visit-location-card h2,
+  .visit-guidance h2 {
+    font-size: 24px;
+  }
+
+  .visit-guidance {
+    padding: 48px 0;
+  }
+}

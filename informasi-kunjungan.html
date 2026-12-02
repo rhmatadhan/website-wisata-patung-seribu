@@ -9,6 +9,7 @@
     />
     <title>Informasi Kunjungan | Wisata Patung Seribu</title>
     <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/visit.css" />
   </head>
   <body>
     <header class="site-header">
@@ -45,21 +46,40 @@
       </nav>
     </header>
     <main class="page-main">
-      <section class="page-hero" aria-labelledby="visit-title">
-        <div class="page-hero-inner container">
-          <p class="eyebrow">Persiapan Pengunjung</p>
+      <section class="visit-hero" aria-labelledby="visit-title">
+        <div class="visit-hero-inner container">
           <h1 id="visit-title">Informasi Kunjungan</h1>
+          <p class="visit-hero-description">
+            Hanya informasi yang sudah dikonfirmasi pengelola.
+          </p>
         </div>
       </section>
-      <section class="content-section">
-        <div class="container">
-          <article class="content-card">
-            <h2>Lokasi dan Panduan</h2>
-            <p>
-              Informasi lokasi, waktu kunjung, akses, dan panduan pengunjung
-              akan ditambahkan pada issue informasi kunjungan khusus.
-            </p>
+      <section class="visit-content" aria-label="Detail kunjungan">
+        <div class="visit-content-grid container">
+          <article class="visit-location-card">
+            <h2>Lokasi dan Waktu</h2>
+            <dl class="visit-details">
+              <div>
+                <dt>Alamat</dt>
+                <dd>[perlu diverifikasi pengelola]</dd>
+              </div>
+              <div>
+                <dt>Waktu kunjung</dt>
+                <dd>[perlu dikonfirmasi pengelola]</dd>
+              </div>
+            </dl>
           </article>
+          <aside class="visit-map-card" aria-label="Lokasi destinasi">
+            <p>[Peta sementara atau tautan peta]</p>
+          </aside>
+        </div>
+      </section>
+      <section class="visit-guidance" aria-label="Panduan pengunjung">
+        <div class="visit-guidance-inner container">
+          <h2>Panduan etika di tempat ibadah</h2>
+          <p>[perlu dikonfirmasi pengelola, tampil hanya bila terverifikasi]</p>
+          <h2>Kontak atau tautan resmi</h2>
+          <p>[tampil hanya bila tersedia dan terverifikasi]</p>
         </div>
       </section>
     </main>
