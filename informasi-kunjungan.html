@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Informasi kunjungan wisata Patung Seribu."
+      content="Informasi kunjungan wisata Patung Seribu: jam buka, tiket masuk, lokasi, peta, dan panduan etika berkunjung."
     />
     <title>Informasi Kunjungan | Wisata Patung Seribu</title>
     <link rel="stylesheet" href="css/styles.css" />
@@ -18,14 +18,10 @@
           class="brand"
           href="index.html"
           aria-label="Beranda Wisata Patung Seribu"
-          ><img
-            class="brand-mark"
-            src="assets/images/patung-seribu.webp"
-            alt="Patung Seribu"
-          /><span class="brand-copy"
-            >Patung Seribu<small>Tanjungpinang</small></span
-          ></a
         >
+          <span class="brand-title">Patung Seribu</span>
+          <small class="brand-location">Tanjungpinang</small>
+        </a>
         <button
           class="nav-toggle"
           type="button"
@@ -37,121 +33,168 @@
           <span></span>
         </button>
         <div class="nav-links" id="primary-menu" data-nav-menu>
-          <a href="index.html">Beranda</a
-          ><a href="profil-sejarah.html">Profil &amp; Sejarah</a
-          ><a href="daya-tarik.html">Daya Tarik</a
-          ><a href="galeri.html">Galeri</a
-          ><a href="informasi-kunjungan.html">Informasi Kunjungan</a>
+          <a href="index.html">Beranda</a>
+          <a href="profil-sejarah.html">Profil &amp; Sejarah</a>
+          <a href="daya-tarik.html">Daya Tarik</a>
+          <a href="galeri.html">Galeri</a>
+          <a href="informasi-kunjungan.html">Informasi Kunjungan</a>
         </div>
       </nav>
     </header>
-    <main class="page-main">
-      <section class="visit-hero" aria-labelledby="visit-title">
-        <div class="visit-hero-inner container">
-          <p class="visit-hero-eyebrow">Lokasi &amp; Panduan Pengunjung</p>
+    <main>
+      <section class="hero hero--visit" aria-labelledby="visit-title">
+        <div class="hero-inner container">
+          <p class="eyebrow">Lokasi &amp; Panduan Pengunjung</p>
           <h1 id="visit-title">Informasi Kunjungan</h1>
-          <p class="visit-hero-description">
-            Rencanakan kunjungan dengan lebih mudah melalui akses lokasi,
-            waktu berkunjung, dan biaya yang tersedia.
+          <p class="hero-description">
+            Rencanakan kunjungan dengan lebih mudah melalui akses lokasi, waktu
+            berkunjung, dan biaya yang tersedia.
           </p>
         </div>
       </section>
-      <section class="visit-content" aria-label="Detail kunjungan">
-        <div class="visit-overview container" aria-label="Ringkasan kunjungan">
-          <div class="visit-overview-item">
-            <span class="visit-overview-icon" aria-hidden="true">07</span>
-            <div>
-              <small>Jam Buka</small>
-              <strong>07.00–17.00 WIB</strong>
+
+      <section class="section visit-section" aria-label="Detail kunjungan">
+        <div class="container">
+          <div class="visit-summary">
+            <h2 class="section-title">Informasi kunjungan</h2>
+            <div class="visit-summary-grid">
+              <article class="visit-summary-card">
+                <span>Jam buka</span>
+                <strong>07.00–17.00 WIB</strong>
+              </article>
+              <article class="visit-summary-card">
+                <span>Tiket masuk</span>
+                <strong
+                  >Rp5.000 (wisatawan lokal), Rp30.000 (wisatawan asing)</strong
+                >
+              </article>
+              <article class="visit-summary-card">
+                <span>Waktu terbaik</span>
+                <strong>Pagi atau sore</strong>
+              </article>
             </div>
           </div>
-          <div class="visit-overview-item">
-            <span class="visit-overview-icon" aria-hidden="true">Rp</span>
-            <div>
-              <small>Tiket Masuk</small>
-              <strong>Sekitar Rp5.000</strong>
-            </div>
-          </div>
-          <div class="visit-overview-item">
-            <span class="visit-overview-icon" aria-hidden="true">＋</span>
-            <div>
-              <small>Plus Code</small>
-              <strong>WG3R+R2P</strong>
-            </div>
-          </div>
-        </div>
-        <div class="visit-content-grid container">
-          <article class="visit-location-card">
-            <div class="visit-card-heading">
-              <p>Informasi utama</p>
-              <h2>Lokasi &amp; Akses</h2>
-            </div>
-            <dl class="visit-details">
-              <div class="visit-detail-row">
-                <dt><span aria-hidden="true">⌖</span> Alamat</dt>
-                <dd>WG3R+R2P, Jl. Asia Afrika, Batu IX, Kec. Tanjungpinang Tim., Kota Tanjung Pinang, Kepulauan Riau 29125</dd>
-              </div>
-              <div class="visit-detail-row">
-                <dt><span aria-hidden="true">◉</span> Posisi</dt>
-                <dd>Area perbukitan kawasan Batu IX / Air Raja, sekitar jalur KM 14 dari arah pusat Kota Tanjungpinang.</dd>
-              </div>
-              <div class="visit-detail-row visit-detail-row-split">
+
+          <div class="visit-location split">
+            <div class="visit-location-copy">
+              <p class="eyebrow">Lokasi destinasi</p>
+              <h2 class="section-title">Lokasi &amp; akses</h2>
+              <p>
+                Vihara Ksitigarbha Bodhisattva atau Patung Seribu berada di
+                kawasan perbukitan Batu IX, Jalan Asia Afrika (Km 14), Kota
+                Tanjungpinang, Kepulauan Riau.
+              </p>
+              <dl class="visit-address">
                 <div>
-                  <dt><span aria-hidden="true">◷</span> Jam buka umum</dt>
-                  <dd>07.00–17.00 WIB</dd>
+                  <dt>Alamat</dt>
+                  <dd>
+                    Jl. Asia Afrika (Km 14), Batu IX, Kec. Tanjungpinang Tim.,
+                    Kota Tanjungpinang, Kepulauan Riau 29125
+                  </dd>
                 </div>
                 <div>
-                  <dt><span aria-hidden="true">☀</span> Waktu terbaik</dt>
-                  <dd>Pagi atau sore menjelang tutup.</dd>
+                  <dt>Plus code</dt>
+                  <dd>WG3R+R2P</dd>
                 </div>
-              </div>
-              <div class="visit-detail-row">
-                <dt><span aria-hidden="true">◇</span> Tiket masuk</dt>
-                <dd>Sekitar Rp5.000 per orang.</dd>
-              </div>
-            </dl>
-          </article>
-          <aside class="visit-map-card" aria-label="Lokasi destinasi">
-            <a
-              class="visit-map-link"
-              href="https://share.google/xAWv2bHrQq6XFIQqA"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img
-                src="assets/images/patung-seribu-map.png"
-                alt="Peta lokasi Vihara Patung Seribu di Tanjungpinang"
-              />
-              <span>Buka lokasi di Google Maps</span>
-            </a>
-          </aside>
+                <div>
+                  <dt>Tiket &amp; parkir</dt>
+                  <dd>
+                    Tiket masuk Rp5.000 (wisatawan lokal), Rp30.000 (wisatawan
+                    asing), dan parkir tidak dipungut biaya (dapat berubah
+                    sesuai kebijakan pengelola).
+                  </dd>
+                </div>
+                <div>
+                  <dt>Pengelola &amp; kontak</dt>
+                  <dd>
+                    Dikelola oleh Yayasan Ling Shan Ji Yu Si (belum tersedia
+                    nomor layanan publik khusus; koordinasi dapat dilakukan
+                    langsung dengan petugas di lokasi saat jam kunjung, atau
+                    melalui Dinas Kebudayaan dan Pariwisata Kota Tanjungpinang
+                    di (0771) 21284).
+                  </dd>
+                </div>
+              </dl>
+              <a
+                class="button button-primary"
+                href="https://www.google.com/maps/search/?api=1&amp;query=0.9043750,104.5400617"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Buka di Google Maps
+              </a>
+            </div>
+
+            <div class="visit-map-card">
+              <iframe
+                title="Peta lokasi Vihara Ksitigarbha Bodhisattva"
+                src="https://maps.google.com/maps?q=0.9043750,104.5400617%20(Vihara%20Ksitigarbha%20Bodhisattva)&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
         </div>
       </section>
+
       <section class="visit-guidance" aria-label="Panduan pengunjung">
-        <div class="visit-guidance-inner container">
+        <div class="container">
           <div class="visit-guidance-heading">
-            <p>Selama Berkunjung</p>
-            <h2>Panduan Etika Berkunjung</h2>
-            <p class="visit-guidance-intro">
-              Patung Seribu adalah area wisata sekaligus tempat peribadatan.
-              Hormati kegiatan ibadah dan aturan khusus yang ditetapkan pengelola.
+            <p class="eyebrow">Selama berkunjung</p>
+            <h2 class="section-title">Panduan etika berkunjung</h2>
+            <p>
+              Patung Seribu adalah kawasan wisata sekaligus tempat peribadatan.
+              Hormati kegiatan ibadah dan aturan yang ditetapkan pengelola.
             </p>
           </div>
           <div class="visit-guidance-grid">
             <article class="visit-guide-card">
-              <span class="visit-guide-icon" aria-hidden="true">01</span>
-              <h3>Berpakaian Sopan</h3>
-              <p>Gunakan pakaian tertutup, rapi, dan nyaman.</p>
+              <span class="visit-guide-number">01</span>
+              <h3>Berpakaian sopan</h3>
+              <p>
+                Gunakan pakaian tertutup, rapi, dan nyaman untuk berjalan di
+                area perbukitan.
+              </p>
             </article>
             <article class="visit-guide-card">
-              <span class="visit-guide-icon" aria-hidden="true">02</span>
-              <h3>Jaga Suasana Khusyuk</h3>
-              <p>Berkata pelan dan hindari gangguan saat ibadah berlangsung.</p>
+              <span class="visit-guide-number">02</span>
+              <h3>Jaga suasana khusyuk</h3>
+              <p>
+                Berkata pelan, hindari gangguan saat ibadah, dan perhatikan
+                petunjuk pengelola.
+              </p>
             </article>
             <article class="visit-guide-card">
-              <span class="visit-guide-icon" aria-hidden="true">03</span>
-              <h3>Hormati Lingkungan</h3>
-              <p>Minta izin saat memotret, buang sampah pada tempatnya, dan jaga patung serta fasilitas.</p>
+              <span class="visit-guide-number">03</span>
+              <h3>Aturan area wisata</h3>
+              <p>
+                Dilarang membuang sampah sembarangan, memanjat patung, atau
+                memasuki area terlarang.
+              </p>
+            </article>
+            <article class="visit-guide-card">
+              <span class="visit-guide-number">04</span>
+              <h3>Rute dari pusat kota</h3>
+              <p>
+                Dari pusat kota Tanjungpinang, perjalanan menuju kawasan Batu IX
+                umumnya sekitar 15–25 menit dengan kendaraan.
+              </p>
+            </article>
+            <article class="visit-guide-card">
+              <span class="visit-guide-number">05</span>
+              <h3>Waktu dan fasilitas</h3>
+              <p>
+                Datang pagi untuk cuaca lebih sejuk. Saat kunjungan, area parkir
+                tersedia dan tidak dipungut biaya.
+              </p>
+            </article>
+            <article class="visit-guide-card">
+              <span class="visit-guide-number">06</span>
+              <h3>Spot foto terbaik</h3>
+              <p>
+                Gunakan deretan patung Lohan, paviliun utama, dan tangga
+                perbukitan saat cahaya pagi atau sore.
+              </p>
             </article>
           </div>
         </div>
@@ -168,15 +211,15 @@
         <div>
           <h2>Halaman</h2>
           <div class="footer-links">
-            <a href="profil-sejarah.html">Profil &amp; Sejarah</a
-            ><a href="daya-tarik.html">Daya Tarik</a>
+            <a href="profil-sejarah.html">Profil &amp; Sejarah</a>
+            <a href="daya-tarik.html">Daya Tarik</a>
           </div>
         </div>
         <div>
           <h2>Pengunjung</h2>
           <div class="footer-links">
-            <a href="galeri.html">Galeri</a
-            ><a href="informasi-kunjungan.html">Informasi Kunjungan</a>
+            <a href="galeri.html">Galeri</a>
+            <a href="informasi-kunjungan.html">Informasi Kunjungan</a>
           </div>
         </div>
         <p class="copyright">&copy; 2026 Wisata Patung Seribu</p>

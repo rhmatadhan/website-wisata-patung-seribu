@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="stylesheet" href="css/home.css" />
   </head>
-  <body class="home-page">
+  <body>
     <header class="site-header">
       <nav class="navbar container" aria-label="Navigasi utama">
         <a
@@ -19,14 +19,8 @@
           href="index.html"
           aria-label="Beranda Wisata Patung Seribu"
         >
-          <img
-            class="brand-mark"
-            src="assets/images/patung-seribu.webp"
-            alt="Patung Seribu"
-          />
-          <span class="brand-copy"
-            >Patung Seribu<small>Tanjungpinang</small></span
-          >
+          <span class="brand-title">Patung Seribu</span>
+          <small class="brand-location">Tanjungpinang</small>
         </a>
         <button
           class="nav-toggle"
@@ -47,133 +41,230 @@
         </div>
       </nav>
     </header>
-    <main class="home-main">
-      <section class="home-hero" aria-labelledby="home-title">
-        <div class="home-hero-inner container">
-          <h1 id="home-title">
-            Patung Seribu
-            <span>(Vihara Ksitigarbha Bodhisattva)</span>
-          </h1>
-          <p class="home-location">Tanjungpinang, Kepulauan Riau</p>
-          <p class="home-hero-description">
-            Temukan pengalaman wisata religi dan budaya khas Tanjungpinang.
+    <main>
+      <section class="hero home-hero" aria-labelledby="home-title">
+        <div class="hero-inner container">
+          <p class="eyebrow">Tanjungpinang, Kepulauan Riau</p>
+          <h1 id="home-title">Patung Seribu</h1>
+          <p class="hero-subtitle">Vihara Ksitigarbha Bodhisattva</p>
+          <p class="hero-description">
+            Jelajahi destinasi wisata religi dan budaya khas Tanjungpinang yang
+            memadukan ratusan patung Lohan, arsitektur Tiongkok klasik, dan
+            lanskap perbukitan.
           </p>
-          <div class="home-hero-actions" aria-label="Akses cepat">
-            <a class="home-button home-button-primary" href="informasi-kunjungan.html"
-              >Kenali tempat ini</a
+          <div class="hero-actions" aria-label="Akses cepat">
+            <a class="button button-primary" href="informasi-kunjungan.html"
+              >Rencanakan kunjungan</a
             >
-            <a class="home-button home-button-secondary" href="galeri.html"
-              >Lihat galeri</a
-            >
+            <a class="button button-light" href="galeri.html">Lihat galeri</a>
           </div>
         </div>
       </section>
 
-      <section class="home-section home-attractions" aria-labelledby="attractions-title">
+      <section class="quick-facts" aria-label="Fakta singkat wisata">
+        <div class="container quick-facts-grid">
+          <article><strong>500+</strong><span>Patung Lohan</span></article>
+          <article><strong>2003</strong><span>Mulai dibangun</span></article>
+          <article>
+            <strong>07.00–17.00</strong><span>Jam kunjung WIB</span>
+          </article>
+          <article>
+            <strong>15–25 menit</strong><span>Dari pusat kota</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="lohan-feature" aria-labelledby="lohan-title">
+        <div class="lohan-feature-image">
+          <img
+            src="assets/images/gallery/lohan-close-up.webp"
+            alt="Tampilan dekat patung bermahkota dengan gestur tangan penghormatan di Vihara Ksitigarbha Bodhisattva"
+            width="1600"
+            height="1200"
+            loading="lazy"
+          />
+        </div>
+        <div class="lohan-feature-copy">
+          <p class="eyebrow">Ciri khas Patung Seribu</p>
+          <h2 class="section-title" id="lohan-title">
+            Patung Lohan yang penuh cerita
+          </h2>
+          <p>
+            Dalam tradisi Buddhis, Lohan atau Arahat adalah sosok yang telah
+            mencapai pencerahan dan dibebaskan dari siklus kelahiran kembali. Di
+            vihara ini, raut dan gestur sekitar 500 patung granit dirancang
+            berbeda—mengisahkan karakter, kebijaksanaan, dan perjalanan menuju
+            ketenangan batin.
+          </p>
+          <a class="text-link" href="daya-tarik.html"
+            >Kenali makna setiap patung</a
+          >
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="attractions-title">
         <div class="container">
-          <h2 id="attractions-title">Daya tarik</h2>
-          <div class="home-attraction-grid">
-            <article class="home-attraction-card">
-              <div class="home-placeholder">
+          <h2 class="section-title" id="attractions-title">Daya tarik</h2>
+          <div class="card-grid attractions-grid">
+            <article class="card">
+              <figure class="card-media">
                 <img
-                  src="assets/images/patung-seribu.webp"
-                  alt="Deretan patung di kawasan Vihara Ksitigarbha Bodhisattva"
-                  width="1200"
-                  height="800"
+                  src="assets/images/gallery/lohan-deretan.webp"
+                  alt="Deretan patung Lohan berbahan batu granit di teras terbuka vihara"
+                  width="1600"
+                  height="1200"
+                  loading="lazy"
                 />
-                <span>Patung dan elemen visual khas</span>
+              </figure>
+              <div class="card-body">
+                <h3 class="card-title">Deretan Patung Lohan</h3>
+                <p class="card-text">
+                  Sekitar 500 pahatan batu granit dengan ekspresi dan gestur
+                  unik berjajar di area terbuka vihara.
+                </p>
               </div>
             </article>
-            <article class="home-attraction-card">
-              <div class="home-placeholder">
+            <article class="card">
+              <figure class="card-media">
                 <img
-                  src="assets/images/patung-seribu.webp"
-                  alt="Detail patung di kawasan Vihara Ksitigarbha Bodhisattva"
-                  width="1200"
-                  height="800"
+                  src="assets/images/gallery/gerbang-paifang.webp"
+                  alt="Gerbang benteng batu utama, patung penjaga, dan paviliun bertingkat di kawasan vihara"
+                  width="1600"
+                  height="1200"
+                  loading="lazy"
                 />
-                <span>Deretan patung di kawasan vihara</span>
+              </figure>
+              <div class="card-body">
+                <h3 class="card-title">Arsitektur Vihara Megah</h3>
+                <p class="card-text">
+                  Gerbang batu Paifang, tembok benteng, dan paviliun bergaya
+                  Tiongkok klasik menghadirkan suasana sakral.
+                </p>
               </div>
             </article>
-            <article class="home-attraction-card">
-              <div class="home-placeholder">
+            <article class="card">
+              <figure class="card-media">
                 <img
-                  src="assets/images/patung-seribu.webp"
-                  alt="Patung-patung putih di kawasan Patung Seribu"
-                  width="1200"
-                  height="800"
+                  src="assets/images/gallery/halaman-perbukitan.webp"
+                  alt="Pelataran terbuka bertangga dan deretan patung Lohan berlatar pepohonan di Batu IX Tanjungpinang"
+                  width="1600"
+                  height="1200"
+                  loading="lazy"
                 />
-                <span>Detail Patung Seribu</span>
+              </figure>
+              <div class="card-body">
+                <h3 class="card-title">Kawasan Perbukitan dan Taman</h3>
+                <p class="card-text">
+                  Pelataran terbuka dan jalur berundak di perbukitan Batu IX
+                  menawarkan panorama alam serta spot foto yang tenang.
+                </p>
               </div>
             </article>
           </div>
-          <a class="home-text-link" href="daya-tarik.html">Lihat semua daya tarik</a>
+          <a class="text-link" href="daya-tarik.html">Lihat semua daya tarik</a>
         </div>
       </section>
 
-      <section class="home-section home-profile" aria-labelledby="profile-title">
-        <div class="container home-profile-grid">
-          <div class="home-profile-copy">
-            <h2 id="profile-title">Profil dan sejarah</h2>
-            <p>Pengenalan singkat destinasi dan perjalanan sejarahnya.</p>
-            <a class="home-text-link" href="profil-sejarah.html">Baca selengkapnya</a>
+      <section
+        class="section section-soft home-profile"
+        aria-labelledby="profile-title"
+      >
+        <div class="container split">
+          <div class="section-copy">
+            <h2 class="section-title" id="profile-title">Profil dan sejarah</h2>
+            <p>
+              Pembangunan Vihara Ksitigarbha Bodhisattva diprakarsai oleh
+              komunitas Buddhis setempat melalui Yayasan Ling Shan Ji Yu Si
+              sejak tahun 2003. Pengerjaan kompleks berarsitektur Tiongkok
+              klasik beserta ratusan patung batu granit dari Tiongkok
+              berlangsung sekitar 14 tahun secara bertahap. Kawasan ini akhirnya
+              diresmikan dan dibuka untuk umum sebagai destinasi wisata religi
+              dan budaya di Tanjungpinang pada 10 Februari 2017.
+            </p>
+            <a class="text-link" href="profil-sejarah.html"
+              >Baca selengkapnya</a
+            >
           </div>
-          <div class="home-profile-media">
+          <div class="media-frame">
             <img
-              src="assets/images/patung-seribu.webp"
-              alt="Deretan patung di kawasan Vihara Ksitigarbha Bodhisattva"
-              width="1200"
-              height="800"
+              src="assets/images/gallery/lorong-taman-vihara.webp"
+              alt="Jalur utama berpohon cemara dan pilar naga menuju patung Ksitigarbha Bodhisattva dan tembok benteng vihara"
+              width="1600"
+              height="1200"
+              loading="lazy"
             />
           </div>
         </div>
       </section>
 
-      <section class="home-section home-gallery" aria-labelledby="gallery-title">
+      <section class="section home-gallery" aria-labelledby="gallery-title">
         <div class="container">
-          <h2 id="gallery-title">Galeri</h2>
+          <h2 class="section-title" id="gallery-title">Galeri</h2>
           <div class="home-gallery-grid" aria-label="Pratinjau galeri">
             <img
-              src="assets/images/patung-seribu.webp"
-              alt="Deretan patung di kawasan Vihara Ksitigarbha Bodhisattva"
-              width="1200"
-              height="800"
+              src="assets/images/gallery/lohan-deretan.webp"
+              alt="Deretan patung Lohan di kawasan Vihara Ksitigarbha Bodhisattva"
+              width="1600"
+              height="1200"
+              loading="lazy"
             />
             <img
-              src="assets/images/patung-seribu.webp"
-              alt="Detail patung di kawasan Vihara Ksitigarbha Bodhisattva"
-              width="1200"
-              height="800"
+              src="assets/images/gallery/ksitigarbha-utama.webp"
+              alt="Patung utama Ksitigarbha Bodhisattva di depan tembok benteng dan paviliun vihara"
+              width="1600"
+              height="900"
+              loading="lazy"
             />
             <img
-              src="assets/images/patung-seribu.webp"
-              alt="Deretan patung putih di Patung Seribu"
-              width="1200"
-              height="800"
+              src="assets/images/gallery/gerbang-paifang.webp"
+              alt="Gerbang benteng batu utama dan paviliun bertingkat di area masuk vihara"
+              width="1600"
+              height="1200"
+              loading="lazy"
             />
             <img
-              src="assets/images/patung-seribu.webp"
-              alt="Suasana kawasan Patung Seribu"
-              width="1200"
-              height="800"
+              src="assets/images/gallery/lohan-ekspresi.webp"
+              alt="Ragam ekspresi wajah, atribut, dan prasasti barisan patung Lohan di kawasan Patung Seribu"
+              width="1600"
+              height="1000"
+              loading="lazy"
             />
           </div>
-          <a class="home-text-link" href="galeri.html">Lihat galeri lengkap</a>
+          <a class="text-link" href="galeri.html">Lihat galeri lengkap</a>
         </div>
       </section>
 
-      <section class="home-section home-visit" aria-labelledby="visit-title">
-        <div class="container home-visit-grid">
-          <div class="home-visit-copy">
-            <h2 id="visit-title">Informasi kunjungan</h2>
-            <p><strong>Alamat:</strong> Tanjungpinang, Kepulauan Riau.</p>
-            <p><strong>Panduan etika:</strong> Ikuti aturan tempat ibadah dan penghormatan pengunjung.</p>
-            <a class="home-button home-button-primary" href="informasi-kunjungan.html"
-              >Buka di aplikasi peta</a
+      <section
+        class="section section-soft home-visit"
+        aria-labelledby="visit-title"
+      >
+        <div class="container split">
+          <div class="section-copy">
+            <h2 class="section-title" id="visit-title">Informasi kunjungan</h2>
+            <p>
+              <strong>Alamat:</strong> Jl. Asia Afrika (Km 14), Batu IX,
+              Tanjungpinang Timur, Kepulauan Riau.
+            </p>
+            <p>
+              <strong>Jam buka:</strong> 07.00–17.00 WIB.
+              <strong>Tiket:</strong> Rp5.000 (wisatawan lokal), Rp30.000
+              (wisatawan asing). <strong>Parkir:</strong> tidak dipungut biaya.
+            </p>
+            <p>
+              <strong>Panduan etika:</strong> Berpakaian sopan, menjaga suasana
+              khusyuk, dan tidak memanjat atau merusak patung.
+            </p>
+            <a class="button button-primary" href="informasi-kunjungan.html"
+              >Lihat panduan lengkap</a
             >
           </div>
-          <div class="home-placeholder home-visit-placeholder" role="img" aria-label="Placeholder peta atau tampilan lokasi">
-            <span>Peta destinasi atau tampilan lokasi</span>
+          <div class="home-visit-media">
+            <iframe
+              title="Peta lokasi Vihara Ksitigarbha Bodhisattva di Tanjungpinang"
+              src="https://maps.google.com/maps?q=0.9043750,104.5400617%20(Vihara%20Ksitigarbha%20Bodhisattva)&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
           </div>
         </div>
       </section>
@@ -189,15 +280,15 @@
         <div>
           <h2>Halaman</h2>
           <div class="footer-links">
-            <a href="profil-sejarah.html">Profil &amp; Sejarah</a
-            ><a href="daya-tarik.html">Daya Tarik</a>
+            <a href="profil-sejarah.html">Profil &amp; Sejarah</a>
+            <a href="daya-tarik.html">Daya Tarik</a>
           </div>
         </div>
         <div>
           <h2>Pengunjung</h2>
           <div class="footer-links">
-            <a href="galeri.html">Galeri</a
-            ><a href="informasi-kunjungan.html">Informasi Kunjungan</a>
+            <a href="galeri.html">Galeri</a>
+            <a href="informasi-kunjungan.html">Informasi Kunjungan</a>
           </div>
         </div>
         <p class="copyright">&copy; 2026 Wisata Patung Seribu</p>
